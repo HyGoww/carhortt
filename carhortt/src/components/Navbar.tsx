@@ -52,11 +52,13 @@ const Navbar = () => {
                                     }`}>New Collection</a>
                             </li>
                         </ul>
-                        <div className='flex'>
+                        <div className='flex gap-4'>
                             <input placeholder='Search...' className={`px-4 py-2 rounded-lg border transition-all duration-300 ${isScrolled
                                 ? 'border-gray-300 bg-white'
                                 : 'border-white/50 bg-white/20 text-white placeholder-white/70'
                                 }`} />
+                                <a href=""><img src="account.png" alt="" className='w-14 h-14 invert' /></a>
+                            
                         </div>
 
                     </div>
